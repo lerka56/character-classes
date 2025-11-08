@@ -1,0 +1,4 @@
+echo node_modules/ > .eslintignore
+echo dist/ >> .eslintignore
+echo coverage/ >> .eslintignore
+echo webpack.config.js >> .eslintignore
